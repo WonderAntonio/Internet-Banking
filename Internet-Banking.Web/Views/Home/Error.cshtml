@@ -1,0 +1,15 @@
+@{
+    ViewData["Title"] = "Error";
+    var apiNoDisponible = ViewData["ApiNoDisponible"] is true;
+}
+
+<h1 class="page-title">Algo salió mal</h1>
+@if (apiNoDisponible)
+{
+    <p class="lead-text">No pudimos comunicarnos con el servicio bancario. Verifica que la API esté en ejecución y vuelve a intentarlo.</p>
+}
+else
+{
+    <p class="lead-text">Ocurrió un error inesperado al procesar tu solicitud. Vuelve a intentarlo en unos minutos.</p>
+}
+<a class="btn btn-primary" asp-controller="Home" asp-action="Index">Volver al inicio</a>

@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking{339D2C53-7A3E-45FE-80CA-937B1A3F01C7}|C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking.Web\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking{339D2C53-7A3E-45FE-80CA-937B1A3F01C7}|solutionrelative:Internet-Banking.Web\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking{339D2C53-7A3E-45FE-80CA-937B1A3F01C7}|C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking{339D2C53-7A3E-45FE-80CA-937B1A3F01C7}|solutionrelative:Internet-Banking.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\controllers\\clientescontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\controllers\\clientescontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\internet-banking.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\internet-banking.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\controllers\\transferenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\controllers\\transferenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\controllers\\cuentascontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\controllers\\cuentascontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\models\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\models\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\models\\cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\models\\cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|c:\\users\\wonde\\documents\\universidad\\monogr\u00E1fico\\proyectos\\internet-banking\\internet-banking\\internet-banking.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E27618A4-D0F6-5038-77C6-8F4973DD2D7C}|Internet-Banking\\Internet-Banking.csproj|solutionrelative:internet-banking\\internet-banking.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Internet-Banking.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking.Web\\appsettings.json",
+              "RelativeToolTip": "Internet-Banking.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T22:23:25.652Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Internet-Banking.http",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Internet-Banking.http",
+              "RelativeDocumentMoniker": "Internet-Banking\\Internet-Banking.http",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Internet-Banking.http",
+              "RelativeToolTip": "Internet-Banking\\Internet-Banking.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-02T21:10:42.783Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Program.cs",
+              "RelativeDocumentMoniker": "Internet-Banking\\Program.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Program.cs",
+              "RelativeToolTip": "Internet-Banking\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAACQAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:50:07.865Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Internet-Banking.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking.Web\\Program.cs",
+              "RelativeToolTip": "Internet-Banking.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T22:11:11.344Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientesControllers.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Controllers\\ClientesControllers.cs",
+              "RelativeDocumentMoniker": "Internet-Banking\\Controllers\\ClientesControllers.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Controllers\\ClientesControllers.cs",
+              "RelativeToolTip": "Internet-Banking\\Controllers\\ClientesControllers.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:31:23.151Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CuentasControllers.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Controllers\\CuentasControllers.cs",
+              "RelativeDocumentMoniker": "Internet-Banking\\Controllers\\CuentasControllers.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Controllers\\CuentasControllers.cs",
+              "RelativeToolTip": "Internet-Banking\\Controllers\\CuentasControllers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:31:44.473Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\appsettings.json",
+              "RelativeDocumentMoniker": "Internet-Banking\\appsettings.json",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\appsettings.json",
+              "RelativeToolTip": "Internet-Banking\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T02:34:45.376Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransferenciasController.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Controllers\\TransferenciasController.cs",
+              "RelativeDocumentMoniker": "Internet-Banking\\Controllers\\TransferenciasController.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Controllers\\TransferenciasController.cs",
+              "RelativeToolTip": "Internet-Banking\\Controllers\\TransferenciasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:32:02.262Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Internet-Banking",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Internet-Banking.csproj",
+              "RelativeDocumentMoniker": "Internet-Banking\\Internet-Banking.csproj",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Internet-Banking.csproj",
+              "RelativeToolTip": "Internet-Banking\\Internet-Banking.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-02T02:34:39.568Z",
+              "OwnerCaption": "Internet-Banking"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Internet-Banking\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Internet-Banking\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowD8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:44:01.792Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Internet-Banking\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Models\\Cliente.cs",
+              "RelativeToolTip": "Internet-Banking\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T02:56:09.448Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Transaccion.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Models\\Transaccion.cs",
+              "RelativeDocumentMoniker": "Internet-Banking\\Models\\Transaccion.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Models\\Transaccion.cs",
+              "RelativeToolTip": "Internet-Banking\\Models\\Transaccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:08:35.065Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cuenta.cs",
+              "DocumentMoniker": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Models\\Cuenta.cs",
+              "RelativeDocumentMoniker": "Internet-Banking\\Models\\Cuenta.cs",
+              "ToolTip": "C:\\Users\\wonde\\Documents\\Universidad\\Monogr\u00E1fico\\Proyectos\\Internet-Banking\\Internet-Banking\\Models\\Cuenta.cs",
+              "RelativeToolTip": "Internet-Banking\\Models\\Cuenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:50:36.467Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

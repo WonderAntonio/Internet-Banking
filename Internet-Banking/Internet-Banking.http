@@ -1,0 +1,11 @@
+@Internet_Banking_HostAddress = http://localhost:5031
+
+GET {{Internet_Banking_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Internet_Banking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

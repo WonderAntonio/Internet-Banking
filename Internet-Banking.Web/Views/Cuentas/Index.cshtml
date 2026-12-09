@@ -1,0 +1,34 @@
+@model List<CuentaViewModel>
+@{
+    ViewData["Title"] = "Mis cuentas";
+}
+
+<div class="page-head">
+    <h1 class="page-title">Mis cuentas</h1>
+    <a class="btn btn-primary" asp-controller="Transferencias" asp-action="Crear">Nueva transferencia</a>
+</div>
+
+@if (!Model.Any())
+{
+    <p class="lead-text">Todavía no tienes cuentas asociadas. Comunícate con tu sucursal.</p>
+}
+else
+{
+    <ul class="ledger">
+        @foreach (var cuenta in Model)
+        {
+            <li>
+                <a class="ledger-row" asp-action="Detalle" asp-route-id="@cuenta.Id">
+                    <span class="ledger-main">
+                        <span class="ledger-type">@cuenta.TipoTexto</span>
+                        <span class="ledger-number">@cuenta.NumeroCuenta</span>
+                    </span>
+                    <span class="ledger-balance">
+                        <span class="ledger-label">Saldo</span>
+                        <span class="amount">RD$ @cuenta.Saldo.ToString("N2")</span>
+                    </span>
+                </a>
+            </li>
+        }
+    </ul>
+}

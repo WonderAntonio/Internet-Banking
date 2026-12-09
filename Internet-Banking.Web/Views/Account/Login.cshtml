@@ -1,0 +1,23 @@
+@model LoginViewModel
+@{
+    ViewData["Title"] = "Ingresar";
+}
+
+<div class="login">
+    <h1 class="page-title">Ingresa a tu banca en línea</h1>
+    <p class="lead-text">Consulta tus cuentas, revisa tus movimientos y transfiere dinero.</p>
+
+    <form asp-action="Login" method="post" novalidate>
+        <div asp-validation-summary="ModelOnly" class="notice notice-error"></div>
+
+        <div class="mb-3">
+            <label asp-for="Correo" class="form-label"></label>
+            <input asp-for="Correo" class="form-control" type="email" autocomplete="email" autofocus />
+            <span asp-validation-for="Correo" class="field-error"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Ingresar</button>
+    </form>
+
+    <p class="hint">Datos de prueba: juan.perez@correo.com o maria.gomez@correo.com</p>
+</div>

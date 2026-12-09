@@ -1,0 +1,56 @@
+@model DetalleCuentaViewModel
+@{
+    ViewData["Title"] = "Cuenta " + Model.Cuenta.NumeroCuenta;
+}
+
+<a class="back-link" asp-action="Index">Mis cuentas</a>
+
+<section class="balance-hero">
+    <div>
+        <p class="balance-type">@Model.Cuenta.TipoTexto</p>
+        <p class="balance-number">@Model.Cuenta.NumeroCuenta</p>
+    </div>
+    <div class="balance-figure">
+        <span class="ledger-label">Saldo disponible</span>
+        <span class="balance-amount">RD$ @Model.Cuenta.Saldo.ToString("N2")</span>
+    </div>
+    <a class="btn btn-primary" asp-controller="Transferencias" asp-action="Crear" asp-route-cuentaId="@Model.Cuenta.Id">Transferir desde esta cuenta</a>
+</section>
+
+<h2 class="section-title">Transacciones</h2>
+
+@if (!Model.Transacciones.Any())
+{
+    <p class="lead-text">Esta cuenta todavía no tiene movimientos.</p>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="tx-table">
+            <thead>
+                <tr>
+                    <th scope="col">Fecha</th>
+                    <th scope="col">Operación</th>
+                    <th scope="col">Cuenta relacionada</th>
+                    <th scope="col" class="text-end">Monto</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var tx in Model.Transacciones)
+                {
+                    <tr>
+                        <td>@tx.Fecha.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td>
+                            @tx.TipoTransaccion
+                            <span class="tag @(tx.EsDebito ? "tag-debit" : "tag-credit")">@tx.Movimiento</span>
+                        </td>
+                        <td class="num">@tx.Contraparte</td>
+                        <td class="text-end amount @(tx.EsDebito ? "amount-debit" : "amount-credit")">
+                            @(tx.EsDebito ? "−" : "+") RD$ @tx.Monto.ToString("N2")
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

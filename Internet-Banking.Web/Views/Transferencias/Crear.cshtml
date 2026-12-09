@@ -1,0 +1,56 @@
+@model TransferenciaViewModel
+@{
+    ViewData["Title"] = "Transferir";
+}
+
+<h1 class="page-title">Transferir dinero</h1>
+
+@if (!Model.Cuentas.Any())
+{
+    <p class="lead-text">Necesitas al menos una cuenta para realizar transferencias.</p>
+}
+else
+{
+    <form asp-action="Crear" method="post" class="transfer-form" novalidate>
+        <div asp-validation-summary="ModelOnly" class="notice notice-error"></div>
+
+        <div class="mb-3">
+            <label asp-for="CuentaOrigenId" class="form-label"></label>
+            <select asp-for="CuentaOrigenId" class="form-select">
+                <option value="">Selecciona una cuenta</option>
+                @foreach (var cuenta in Model.Cuentas)
+                {
+                    <option value="@cuenta.Id" selected="@(Model.CuentaOrigenId == cuenta.Id)">
+                        @cuenta.TipoTexto @cuenta.NumeroCuenta · RD$ @cuenta.Saldo.ToString("N2")
+                    </option>
+                }
+            </select>
+            <span asp-validation-for="CuentaOrigenId" class="field-error"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="NumeroCuentaDestino" class="form-label"></label>
+            <input asp-for="NumeroCuentaDestino" class="form-control" list="mis-cuentas" autocomplete="off" inputmode="numeric" />
+            <datalist id="mis-cuentas">
+                @foreach (var cuenta in Model.Cuentas)
+                {
+                    <option value="@cuenta.NumeroCuenta">@cuenta.TipoTexto</option>
+                }
+            </datalist>
+            <div class="form-text">Escribe el número de cuenta, o elige una de tus cuentas.</div>
+            <span asp-validation-for="NumeroCuentaDestino" class="field-error"></span>
+        </div>
+
+        <div class="mb-4">
+            <label asp-for="Monto" class="form-label"></label>
+            <div class="input-group">
+                <span class="input-group-text">RD$</span>
+                <input asp-for="Monto" class="form-control" type="number" step="0.01" min="0.01" inputmode="decimal" />
+            </div>
+            <span asp-validation-for="Monto" class="field-error"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Transferir</button>
+        <a class="btn btn-quiet" asp-controller="Cuentas" asp-action="Index">Cancelar</a>
+    </form>
+}
